@@ -35,3 +35,6 @@
 - 경로: OSRM 공개 서버 · 장소 검색: Nominatim
 - 지도: © OpenStreetMap contributors, © CARTO, Esri
 - 날씨: Open-Meteo
+
+## 개발 정리
+- 구조, 동작, 버전 이력, 빌드·배포 방법: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)

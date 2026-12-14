@@ -15,7 +15,7 @@
 3. 설치 후 `퇴근길 서울CCTV`를 실행합니다.
 
 ### 파일 확인 (선택)
-- APK SHA-256: `3531d6073f747d5432ae8aecfe7448fcc1bb33719ab94f3b05e6b6c1732e5722`
+- APK SHA-256: `d0dfa0491821d890a6cb6636981a1cb24f0bc19f9289c19d36505e92f25e77fc`
 - 서명 인증서 SHA-256: `5b476038f24f304b5356cce07d3d28203e62acc708d07ea842cff39bcf8fb7b8`
 
 ## 기능
